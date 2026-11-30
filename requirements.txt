@@ -1,0 +1,10 @@
+
+# Dependencies for SIPaKMeD Pap Smear Classification
+
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+torchvision
+Pillow

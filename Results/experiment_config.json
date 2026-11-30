@@ -1,0 +1,40 @@
+{
+    "dataset": "SIPaKMeD",
+    "number_of_images": 4049,
+    "number_of_classes": 5,
+    "class_names": [
+        "Dyskeratotic",
+        "Koilocytotic",
+        "Metaplastic",
+        "Parabasal",
+        "Superficial-Intermediate"
+    ],
+    "architecture": "ResNet-18",
+    "use_pretrained": false,
+    "image_size": 224,
+    "batch_size": 32,
+    "maximum_epochs": 100,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "early_stopping_patience": 12,
+    "early_stopping_min_delta": 0.0001,
+    "scheduler_patience": 4,
+    "scheduler_factor": 0.5,
+    "minimum_learning_rate": 1e-06,
+    "edl_annealing_epochs": 10,
+    "ece_bins": 15,
+    "seed": 42,
+    "split": {
+        "training": 2915,
+        "validation": 324,
+        "testing": 810
+    },
+    "best_epoch_softmax": 51,
+    "best_epoch_edl": 76,
+    "metrics": [
+        "Accuracy",
+        "Macro-F1",
+        "NLL",
+        "ECE"
+    ]
+}
